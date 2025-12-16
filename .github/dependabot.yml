@@ -1,0 +1,77 @@
+# Dependabot configuration for automated dependency updates
+# GitHub will automatically detect your package ecosystem and update this accordingly
+# Documentation: https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file
+
+version: 2
+updates:
+  # Enable when using npm/Node.js
+  # - package-ecosystem: "npm"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #     day: "monday"
+  #   open-pull-requests-limit: 10
+  #   reviewers:
+  #     - "your-github-username"
+  #   labels:
+  #     - "dependencies"
+  #     - "automated"
+  #   commit-message:
+  #     prefix: "chore(deps):"
+  #   groups:
+  #     dev-dependencies:
+  #       dependency-type: "development"
+  #     production-dependencies:
+  #       dependency-type: "production"
+
+  # Enable when using pip/Python
+  # - package-ecosystem: "pip"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #     day: "monday"
+  #   open-pull-requests-limit: 10
+  #   reviewers:
+  #     - "your-github-username"
+  #   labels:
+  #     - "dependencies"
+  #     - "python"
+
+  # Enable when using bundler/Ruby
+  # - package-ecosystem: "bundler"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #   open-pull-requests-limit: 10
+
+  # Enable when using Cargo/Rust
+  # - package-ecosystem: "cargo"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #   open-pull-requests-limit: 10
+
+  # Enable when using Go modules
+  # - package-ecosystem: "gomod"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #   open-pull-requests-limit: 10
+
+  # Enable when using Docker
+  # - package-ecosystem: "docker"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #   open-pull-requests-limit: 5
+
+  # Always monitor GitHub Actions
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    labels:
+      - "dependencies"
+      - "github-actions"
